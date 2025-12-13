@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Weather App — Animated</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- ⭐ FOG LAYER (added) -->
+    <div id="fog"></div>
+
+    <!-- ⭐ MOVING BIRDS (already added but repositioned for animation) -->
+    <img id="birds" src="birds.png" alt="birds">
+
+    <!-- Weather animation canvas -->
+    <canvas id="weatherCanvas"></canvas>
+
+    <main class="app">
+        <h1>Weather App</h1>
+
+        <div class="controls">
+            <input id="city" type="text" placeholder="Enter city (e.g. London)" />
+            <button id="btn">Get Weather</button>
+        </div>
+
+        <div id="result" class="result-card">
+            <div class="placeholder">Type a city and click <strong>Get Weather</strong></div>
+        </div>
+
+        <footer class="hint">Tip: run with a local server (http://localhost:8000)</footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
